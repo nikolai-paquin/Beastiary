@@ -49,7 +49,7 @@ Island 5 (`/Users/nikolai/Island test with my assets`, `v5.html`, "WebGPU Gold")
 - **Conventions:** a beast faces +z with its back to +y. The Natural Textures relief is shaded, never displaced, on a beast (displacing would undo the skinning); `beast.prepare(renderer)` must be called before each frame.
 - No copied code; methods cited from papers in a comment above the code. Comments say what a thing is and why, in plain English.
 - Library guarantees: honour reduced motion, pause off screen, cap pixel ratio at 2, return null without WebGPU, no network calls beyond the files the page hands over.
-- The repository is public at github.com/nikolai-paquin/Beastiary (the owner's word, 2026-12-05), with the live demo on GitHub Pages from the `gh-pages` branch: `npm run publish:demo` builds it here and pushes it (a GitHub workflow cannot build it: Natural Textures' WebGPU source is not on GitHub). Commit and push only when the owner asks.
+- The repository is public at github.com/nikolai-paquin/Beastiary (the owner's word, 2026-12-05), with the live demo on GitHub Pages from `docs/` on `main`: `npm run publish:demo` builds it there, to be committed and pushed (a GitHub workflow cannot build it: Natural Textures' WebGPU source is not on GitHub; a separate `gh-pages` branch was tried first and dropped as one more thing to push by hand). The terminal here has no GitHub sign-in: the owner pushes from GitHub Desktop. Commit and push only when the owner asks.
 - Whether a beast looks right is the owner's call. Show the screenshot; do not claim it.
 
 ## Checking by eye

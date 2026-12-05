@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Beastiary Studio</title>
+    <meta name="description" content="Animals grown from a small recipe: an open-source WebGPU creature generator." />
+    <script type="module" crossorigin src="./assets/index-CvqryAiV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DQhxSvV9.css">
+  </head>
+  <body>
+    <a class="skip" href="#stage">Skip to the beast</a>
+    <nav class="list" aria-label="Beasts" id="nav">
+      <p class="mark"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1.5 8c2-3 5-4 8-2.5l3-2.5v10l-3-2.5C6.500 12 3.500 11 1.500 8Z"/><circle cx="4.6" cy="7.4" r=".5"/></svg>Beastiary <span>Studio</span></p>
+      <input class="filter" id="filter" type="search" placeholder="Filter beasts" aria-label="Filter beasts" autocomplete="off" spellcheck="false" />
+      <div id="list"></div>
+      <p class="empty none-found" id="none-found" hidden>No beast matches</p>
+    </nav>
+    <p class="wordmark" aria-hidden="true">Beastiary</p>
+    <main>
+      <div class="stage" id="stage" role="img" aria-label="The chosen beast. Drag to turn it; scroll or pinch to come closer."></div>
+      <section class="label" id="label" aria-live="polite"></section>
+    </main>
+    <aside class="inspector" id="inspector" aria-label="Inspector">
+      <button class="handle" id="sheet" type="button" aria-expanded="false" aria-controls="panel"><span>Inspector</span><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l4-4 4 4"/></svg></button>
+      <div class="panel" id="panel"></div>
+      <p class="help" id="help">Hover a control to read what it does. Double-click a label to reset it.</p>
+    </aside>
+  </body>
+</html>
