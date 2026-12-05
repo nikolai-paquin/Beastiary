@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "id": "crested-penguin",
+  "name": "Crested Penguin",
+  "kind": "model",
+  "seed": 1,
+  "group": "Birds",
+  "size": {
+    "length": 0.31
+  },
+  "model": {
+    "axis": "z",
+    "ground": true
+  },
+  "rig": {
+    "type": "wings",
+    "shoulder": 0.3,
+    "walks": true,
+    "folds": true
+  },
+  "motion": {
+    "speed": 1.05
+  },
+  "surface": {
+    "gloss": 0,
+    "roughness": 0.85,
+    "shine": 0.3,
+    "fur": "animal/rabbit-fur",
+    "furLength": 0.5,
+    "furLay": 0.85,
+    "furDensity": 2.0,
+    "furContrast": 0.2
+  }
+}

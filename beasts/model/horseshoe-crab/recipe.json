@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "id": "horseshoe-crab",
+  "name": "Horseshoe Crab",
+  "kind": "model",
+  "seed": 1,
+  "group": "Crabs & Lobsters",
+  "size": {
+    "length": 0.45
+  },
+  "model": {
+    "axis": "z",
+    "flip": true,
+    "tail": 0.42,
+    "tailLift": 40,
+    "ground": true
+  },
+  "rig": {
+    "type": "spine",
+    "joints": 4,
+    "head": 0.55,
+    "trail": 0
+  },
+  "motion": {
+    "amplitude": 0.3,
+    "wave": 0.5,
+    "whole": 0,
+    "roll": 0,
+    "flutter": 0,
+    "speed": 0.5
+  },
+  "surface": {
+    "finLight": 0,
+    "roughness": 0.55,
+    "gloss": 0.12,
+    "shine": 0.6
+  }
+}

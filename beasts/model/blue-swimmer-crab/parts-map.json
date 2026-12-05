@@ -1,0 +1,15 @@
+{
+  "about": "Which of Tripo's pieces (tripo_part_N in segmented.glb) make each limb, from the body outward. Every piece not named is the body. Read by scripts/limbs.mjs, which writes limbs.json.",
+  "limbs": [
+    { "name": "claw_l", "role": "claw", "segments": [[2], [10], [13, 17, 35, 66, 74], [9]] },
+    { "name": "claw_r", "role": "claw", "segments": [[42], [8], [26, 65, 3], [19]] },
+    { "name": "leg_l1", "role": "leg", "segments": [[52], [40], [56], [4]] },
+    { "name": "leg_l2", "role": "leg", "segments": [[53], [57], [64], [22]] },
+    { "name": "leg_l3", "role": "leg", "segments": [[32], [59], [38], [20]] },
+    { "name": "leg_r1", "role": "leg", "segments": [[12], [16]] },
+    { "name": "leg_r2", "role": "leg", "segments": [[55], [68], [71], [43]] },
+    { "name": "leg_r3", "role": "leg", "segments": [[41], [39], [37], [73], [69]] },
+    { "name": "paddle_l", "role": "paddle", "segments": [[30], [15], [6, 48], [0, 47], [25]] },
+    { "name": "paddle_r", "role": "paddle", "segments": [[36], [11], [7, 50], [1, 49], [18]] }
+  ]
+}

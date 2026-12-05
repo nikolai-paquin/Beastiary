@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "id": "wild-boar",
+  "name": "Wild Boar",
+  "kind": "model",
+  "seed": 1,
+  "group": "Animals",
+  "size": {
+    "length": 1.5
+  },
+  "model": {
+    "axis": "x",
+    "ground": true
+  },
+  "rig": {
+    "type": "four-legs"
+  },
+  "motion": {
+    "speed": 1,
+    "stride": 1
+  },
+  "surface": {
+    "fur": "animal/bear-fur",
+    "gloss": 0,
+    "roughness": 0.9,
+    "shine": 0.3,
+    "furLength": 0.45,
+    "furLay": 0.6
+  }
+}

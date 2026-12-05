@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "id": "tiger-oscar",
+  "name": "Tiger Oscar",
+  "kind": "model",
+  "seed": 1,
+  "group": "Fish",
+  "size": {
+    "length": 0.3
+  },
+  "model": {
+    "flip": true
+  },
+  "surface": {
+    "gloss": 0.15,
+    "roughness": 0.5,
+    "shine": 0.6
+  }
+}

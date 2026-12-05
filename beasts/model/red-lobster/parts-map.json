@@ -1,0 +1,159 @@
+{
+  "about": "Which of Tripo's pieces (tripo_part_N in model.glb, which is the model in pieces) make each limb. Read by scripts/limbs.mjs, which writes limbs.json. The claws came as one piece each, fingers and all, so they do not open; pieces 12 and 15, which lie along the claws, are the front legs' far ends.",
+  "body": [
+    54,
+    56,
+    23,
+    51,
+    45,
+    19,
+    52,
+    47,
+    50,
+    46,
+    22,
+    11,
+    18,
+    16,
+    53,
+    41,
+    33,
+    55,
+    17,
+    61,
+    29,
+    57,
+    59
+  ],
+  "limbs": [
+    {
+      "name": "claw_l",
+      "role": "claw",
+      "segments": [
+        [
+          30,
+          31
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "name": "claw_r",
+      "role": "claw",
+      "segments": [
+        [
+          6
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "name": "feeler_l",
+      "role": "feeler",
+      "from": [
+        9
+      ],
+      "cuts": [
+        0.5
+      ],
+      "via": [
+        4
+      ]
+    },
+    {
+      "name": "feeler_r",
+      "role": "feeler",
+      "from": [
+        7
+      ],
+      "cuts": [
+        0.5
+      ],
+      "via": [
+        5
+      ]
+    },
+    {
+      "name": "feeler_l2",
+      "role": "feeler",
+      "segments": [
+        [
+          39
+        ]
+      ]
+    },
+    {
+      "name": "feeler_r2",
+      "role": "feeler",
+      "segments": [
+        [
+          40
+        ]
+      ]
+    },
+    {
+      "name": "leg_l1",
+      "role": "leg",
+      "from": [
+        35
+      ]
+    },
+    {
+      "name": "leg_l2",
+      "role": "leg",
+      "from": [
+        34
+      ]
+    },
+    {
+      "name": "leg_l3",
+      "role": "leg",
+      "from": [
+        28
+      ]
+    },
+    {
+      "name": "leg_r1",
+      "role": "leg",
+      "from": [
+        36
+      ]
+    },
+    {
+      "name": "leg_r2",
+      "role": "leg",
+      "from": [
+        32
+      ]
+    },
+    {
+      "name": "leg_r3",
+      "role": "leg",
+      "from": [
+        14
+      ]
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "from": [
+        13
+      ],
+      "cuts": [
+        0.2,
+        0.42,
+        0.62,
+        0.8
+      ],
+      "via": [
+        48,
+        49,
+        26
+      ]
+    }
+  ]
+}

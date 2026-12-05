@@ -1,0 +1,152 @@
+{
+  "assets": {
+    "beasts/model/sturgeon/model.glb": {
+      "source": "Made by the owner in Tripo (file: sturgeon fish 3d model.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/red-arowana/model.glb": {
+      "source": "Made by the owner in Tripo (file: 54a010f0-5ad8-4577-9f67-54693b1e4b9f.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/blue-swimmer-crab/model.glb": {
+      "source": "Made by the owner in Tripo (file: 9f36048c-9f55-49d1-839d-fd2deacd814f.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/blue-swimmer-crab/segmented.glb": {
+      "source": "The same crab cut into 78 pieces by Tripo's part segmentation, given by the owner on 2026-12-02 (file: 9f36048c-9f55-49d1-839d-fd2deacd814f.glb, second version). Used only as labels for limbs.json; not drawn.",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/horseshoe-crab/model.glb": {
+      "source": "Made by the owner in Tripo (file: Horseshoe crab.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/dolphin/model.glb": {
+      "source": "Made by the owner in Tripo (file: dolphin 3d model.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/whale-shark/model.glb": {
+      "source": "Made by the owner in Tripo (file: whale shark 3d model.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/black-sturgeon/model.glb": {
+      "source": "model.original.glb with one shell taken out (the squid in its mouth) by scripts/shells.mjs --drop 2, on the owner's word, 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/blue-koi/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_4a2d31e5-9b0c-407b-8114-fdc0b3b01350.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/giant-grouper/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_5574087f-5523-45f3-b61c-f5478e91028a.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/yellowfin-tuna/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_74a4b34d-8c49-458d-90df-745c7094dbca.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/green-oscar/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_90628d4c-cf7e-4036-ba6f-18a87cded322.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/tiger-oscar/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_9098be8e-7c97-4d50-9c62-0758888930ed.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/pink-jellyfish/model.glb": {
+      "source": "model.original.glb with one shell taken out (a cone standing in the middle of it) by scripts/shells.mjs --drop 15, on the owner's word, 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/leopard-shark/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_b26537fa-567b-4990-83d8-6a748e4d0f69.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/spotted-grouper/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_db6ed45e-db3f-4009-a9ff-d0eb2c4b29c9.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/peacock-bass/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_df86d69a-ab06-4c80-b284-196470c4e645.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/red-oscar/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_f18aef4e-1a04-43f0-8961-0b590a3c8d00.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/arapaima/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_f1f97445-96e4-4f26-8b03-1b2c4b651dda.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/blue-lobster/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_c19a8d39-76d4-45ee-a02e-e987513e32f2.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02 . Cut into pieces by Tripo's part segmentation; the pieces' pictures are packed into one on load.",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/red-lobster/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_d84e593e-2540-4bb0-9db9-20bb87091224.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02 . Cut into pieces by Tripo's part segmentation; the pieces' pictures are packed into one on load.",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/black-sturgeon/model.original.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_06d60340-8614-4d3c-8a92-197a11c861e1.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/pink-jellyfish/model.original.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_b0becc97-8e25-4fb5-bd73-08df03ddd8aa.glb in New Sea Animal Models.zip, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/little-blue-penguin/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_2348d24c-2a7a-4902-866e-f64347f7bdea.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/brown-seabird/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_289c3415-3bd5-4498-8aec-288ea5c1aeaf.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/raven/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_33c61cc7-3f86-4803-84c4-f1f690745a7c.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/king-penguin/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_3ea5a291-a848-4842-9fac-f9ccaa0c9226.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/crested-penguin/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_490fecc7-ee3b-4ed0-9e6d-ee6da2f4442d.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/seagull/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_9c12a8de-62fa-4a01-8051-c254337f2cc4.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/african-penguin/model.glb": {
+      "source": "Made by the owner in Tripo (file: tripo_convert_b7928380-9929-43c9-881e-43b31774d324.glb, generator tag: Tripo), given on 2026-12-02",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/fallow-doe/model.glb": {
+      "source": "Made by the owner in Tripo (file: deer 3d model.glb, generator tag: Tripo), given on 2026-12-05",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/fallow-buck/model.glb": {
+      "source": "Made by the owner in Tripo (file: Male deer 3d model.glb, generator tag: Tripo), given on 2026-12-05",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/white-fallow-deer/model.glb": {
+      "source": "Made by the owner in Tripo (file: white reindeer 3d model.glb; the owner calls it a white fallow deer), given on 2026-12-05",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/musk-ox/model.glb": {
+      "source": "Made by the owner in Tripo (file: musk ox 3d model.glb, generator tag: Tripo), given on 2026-12-05",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/black-wolf/model.glb": {
+      "source": "Made by the owner in Tripo (file: Black wolf model.glb, generator tag: Tripo), given on 2026-12-05",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/wild-boar/model.glb": {
+      "source": "Made by the owner in Tripo (file: wild boar 3d model.glb, generator tag: Tripo), given on 2026-12-05",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    },
+    "beasts/model/irish-wolfhound/model.glb": {
+      "source": "Made by the owner in Tripo (file: 32ac315a-4f27-4c0a-86b2-98efcd5c0256.glb, generator tag: Tripo), given on 2026-12-05",
+      "licence": "Owner's own work; the Tripo plan's terms are the owner's to confirm"
+    }
+  }
+}

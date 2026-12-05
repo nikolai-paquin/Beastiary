@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "pink-jellyfish",
+  "name": "Pink Jellyfish",
+  "kind": "model",
+  "seed": 1,
+  "group": "Jellyfish",
+  "size": {
+    "length": 0.4
+  },
+  "model": {
+    "axis": "z"
+  },
+  "rig": {
+    "type": "bell",
+    "joints": 10,
+    "head": 0.3
+  },
+  "motion": {
+    "pulse": 1,
+    "speed": 0.55,
+    "amplitude": 0.6,
+    "wave": 0.9,
+    "flutter": 0
+  },
+  "surface": {
+    "finLight": 0,
+    "roughness": 0.5,
+    "gloss": 0.15,
+    "shine": 0.6
+  }
+}

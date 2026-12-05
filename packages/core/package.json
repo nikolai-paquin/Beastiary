@@ -1,0 +1,8 @@
+{
+  "name": "@beastiary/core",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Animals grown from a small recipe: plain typed-array geometry, a skeleton and clips. No three.js, no DOM.",
+  "license": "MIT",
+  "exports": { ".": "./src/index.ts" }
+}

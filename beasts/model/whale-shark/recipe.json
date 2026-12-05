@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "whale-shark",
+  "name": "Whale Shark",
+  "kind": "model",
+  "seed": 1,
+  "group": "Sharks",
+  "size": {
+    "length": 8
+  },
+  "rig": {
+    "joints": 18,
+    "head": 0.3,
+    "trail": 0.3
+  },
+  "motion": {
+    "amplitude": 0.5,
+    "wave": 0.75,
+    "whole": 0.25,
+    "roll": 0.15,
+    "flutter": 0.1,
+    "speed": 0.35
+  },
+  "surface": {
+    "roughness": 0.5,
+    "bump": 0.1,
+    "finLight": 0,
+    "saturation": 0.55,
+    "crisp": 0.8,
+    "grain": 0.5,
+    "gloss": 0.15,
+    "shine": 0.6
+  },
+  "model": {
+    "flip": true
+  },
+  "pattern": {
+    "tint": "#4a5a66",
+    "tintAmount": 0.25,
+    "belly": "#dfe4e2",
+    "bellyAmount": 0.7,
+    "line": -0.55,
+    "lineSoft": 0.3
+  }
+}

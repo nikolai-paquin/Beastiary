@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "blue-swimmer-crab",
+  "name": "Blue Swimmer Crab",
+  "kind": "model",
+  "seed": 1,
+  "group": "Crabs & Lobsters",
+  "size": {
+    "length": 0.35
+  },
+  "model": {
+    "axis": "z",
+    "flip": true,
+    "pitch": 90
+  },
+  "rig": {
+    "type": "limbs"
+  },
+  "surface": {
+    "gloss": 0.12,
+    "roughness": 0.55,
+    "shine": 0.6
+  }
+}

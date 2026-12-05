@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "king-penguin",
+  "name": "King Penguin",
+  "kind": "model",
+  "seed": 1,
+  "group": "Birds",
+  "size": {
+    "length": 0.68
+  },
+  "model": {
+    "axis": "z",
+    "ground": true
+  },
+  "rig": {
+    "type": "wings",
+    "shoulder": 0.36,
+    "walks": true
+  },
+  "motion": {
+    "speed": 0.75
+  },
+  "surface": {
+    "gloss": 0,
+    "roughness": 0.85,
+    "shine": 0.3,
+    "fur": "animal/seal-skin",
+    "furLength": 1.6,
+    "furLay": 0.8,
+    "furDensity": 2.0,
+    "furContrast": 0.2
+  }
+}

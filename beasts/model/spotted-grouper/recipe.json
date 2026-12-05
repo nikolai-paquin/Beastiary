@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "id": "spotted-grouper",
+  "name": "Spotted Grouper",
+  "kind": "model",
+  "seed": 1,
+  "group": "Fish",
+  "size": {
+    "length": 0.5
+  },
+  "model": {
+    "axis": "z",
+    "pitch": 90,
+    "roll": -90
+  },
+  "surface": {
+    "gloss": 0.15,
+    "roughness": 0.5,
+    "shine": 0.6
+  }
+}

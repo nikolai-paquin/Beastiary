@@ -1,0 +1,151 @@
+{
+  "about": "Which of Tripo's pieces (tripo_part_N in model.glb, which is the model in pieces) make each limb. Read by scripts/limbs.mjs, which writes limbs.json. Pieces 22 and 21 are thighs that two legs share on each side, so they stay with the body.",
+  "body": [
+    3,
+    20,
+    46,
+    47,
+    50,
+    51,
+    53,
+    54,
+    22,
+    21
+  ],
+  "limbs": [
+    {
+      "name": "claw_l",
+      "role": "claw",
+      "segments": [
+        [
+          0
+        ],
+        [
+          7
+        ],
+        [
+          2
+        ],
+        [
+          17
+        ]
+      ]
+    },
+    {
+      "name": "claw_r",
+      "role": "claw",
+      "segments": [
+        [
+          1
+        ],
+        [
+          4
+        ],
+        [
+          6,
+          57
+        ]
+      ]
+    },
+    {
+      "name": "feeler_l",
+      "role": "feeler",
+      "segments": [
+        [
+          49
+        ]
+      ]
+    },
+    {
+      "name": "feeler_r",
+      "role": "feeler",
+      "segments": [
+        [
+          48
+        ]
+      ]
+    },
+    {
+      "name": "leg_l1",
+      "role": "leg",
+      "from": [
+        14
+      ],
+      "via": [
+        39,
+        34
+      ]
+    },
+    {
+      "name": "leg_l2",
+      "role": "leg",
+      "from": [
+        52
+      ],
+      "via": [
+        26,
+        33
+      ]
+    },
+    {
+      "name": "leg_l3",
+      "role": "leg",
+      "from": [
+        32
+      ]
+    },
+    {
+      "name": "leg_l4",
+      "role": "leg",
+      "from": [
+        31
+      ]
+    },
+    {
+      "name": "leg_r1",
+      "role": "leg",
+      "from": [
+        9
+      ],
+      "via": [
+        28
+      ]
+    },
+    {
+      "name": "leg_r2",
+      "role": "leg",
+      "from": [
+        10
+      ],
+      "via": [
+        27
+      ]
+    },
+    {
+      "name": "leg_r3",
+      "role": "leg",
+      "from": [
+        30
+      ]
+    },
+    {
+      "name": "leg_r4",
+      "role": "leg",
+      "from": [
+        29
+      ]
+    },
+    {
+      "name": "tail",
+      "role": "tail",
+      "from": [
+        36
+      ],
+      "cuts": [
+        0.2,
+        0.45,
+        0.7
+      ]
+    }
+  ]
+}

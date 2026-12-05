@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "yellowfin-tuna",
+  "name": "Yellowfin Tuna",
+  "kind": "model",
+  "seed": 1,
+  "group": "Fish",
+  "size": {
+    "length": 1.5
+  },
+  "motion": {
+    "amplitude": 0.4,
+    "wave": 0.6,
+    "whole": 0.05,
+    "speed": 2.2
+  },
+  "surface": {
+    "gloss": 0.15,
+    "roughness": 0.5,
+    "shine": 0.6
+  }
+}

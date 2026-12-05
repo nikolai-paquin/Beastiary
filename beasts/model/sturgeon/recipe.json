@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "sturgeon",
+  "name": "Sturgeon",
+  "kind": "model",
+  "seed": 1,
+  "group": "Fish",
+  "size": {
+    "length": 1.2
+  },
+  "model": {
+    "flip": true
+  },
+  "rig": {
+    "joints": 16,
+    "head": 0.24
+  },
+  "motion": {
+    "amplitude": 0.6,
+    "wave": 1,
+    "whole": 0.3,
+    "speed": 1.1
+  },
+  "surface": {
+    "gloss": 0.15,
+    "roughness": 0.5,
+    "shine": 0.6
+  }
+}

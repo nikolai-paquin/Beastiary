@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "black-sturgeon",
+  "name": "Black Sturgeon",
+  "kind": "model",
+  "seed": 1,
+  "group": "Fish",
+  "size": {
+    "length": 1.0
+  },
+  "model": {
+    "flip": true
+  },
+  "motion": {
+    "amplitude": 0.55,
+    "wave": 0.9,
+    "whole": 0.3,
+    "speed": 1.0
+  },
+  "surface": {
+    "gloss": 0.15,
+    "roughness": 0.5,
+    "shine": 0.6
+  }
+}

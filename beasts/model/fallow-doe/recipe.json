@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "fallow-doe",
+  "name": "Fallow Doe",
+  "kind": "model",
+  "seed": 1,
+  "group": "Animals",
+  "size": {
+    "length": 1.3
+  },
+  "model": {
+    "axis": "x",
+    "ground": true
+  },
+  "rig": {
+    "type": "four-legs"
+  },
+  "motion": {
+    "speed": 1,
+    "stride": 1
+  },
+  "surface": {
+    "fur": "animal/deer-hide",
+    "gloss": 0,
+    "roughness": 0.9,
+    "shine": 0.3
+  }
+}

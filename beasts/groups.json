@@ -1,0 +1,4 @@
+{
+  "about": "The owner's categories, in the order the studio lists them. A category named here has its shelf in the list even while it is empty, so there is somewhere to put the next beast. To make a category, add its name; a beast is filed under one by the `group` in its recipe (the Group picker in the studio).",
+  "groups": ["Fish", "Sharks", "Sea Mammals", "Crabs & Lobsters", "Jellyfish", "Birds", "Animals"]
+}

@@ -1,0 +1,36 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "studio",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
+      "port": 5251
+    },
+    {
+      "name": "island",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "/Users/nikolai/Island test with my assets",
+        "run",
+        "dev"
+      ],
+      "port": 5230
+    },
+    {
+      "name": "studio-built",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "preview",
+        "-w",
+        "apps/studio"
+      ],
+      "port": 5252
+    }
+  ]
+}

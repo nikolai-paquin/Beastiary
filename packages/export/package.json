@@ -1,0 +1,8 @@
+{
+  "name": "@beastiary/export",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Writes a grown beast to a GLB: the mesh, its skeleton and skin, its clips and its textures. Pure TypeScript, no three.js.",
+  "license": "MIT",
+  "exports": { ".": "./src/index.ts" }
+}

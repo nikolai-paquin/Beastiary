@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["vite/client"],
+    "paths": {
+      "@beastiary/core": ["../../packages/core/src/index.ts"],
+      "@beastiary/three": ["../../packages/three/src/index.ts"],
+      "@beastiary/three/fur": ["../../packages/three/src/fur.ts"],
+      "@beastiary/export": ["../../packages/export/src/index.ts"],
+      "@natural-textures/core": ["../../../Web Texture Studio Texture.io/packages/core/src/index.ts"],
+      "@natural-textures/core/*": ["../../../Web Texture Studio Texture.io/packages/core/src/*/index.ts"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}

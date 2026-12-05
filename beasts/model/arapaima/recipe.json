@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "arapaima",
+  "name": "Arapaima",
+  "kind": "model",
+  "seed": 1,
+  "group": "Fish",
+  "size": {
+    "length": 2.2
+  },
+  "model": {
+    "flip": true
+  },
+  "motion": {
+    "amplitude": 0.55,
+    "wave": 0.9,
+    "whole": 0.35,
+    "speed": 0.8
+  },
+  "surface": {
+    "gloss": 0.15,
+    "roughness": 0.5,
+    "shine": 0.6
+  }
+}

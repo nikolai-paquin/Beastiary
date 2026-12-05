@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "id": "giant-grouper",
+  "name": "Giant Grouper",
+  "kind": "model",
+  "seed": 1,
+  "group": "Fish",
+  "size": {
+    "length": 1.2
+  },
+  "motion": {
+    "amplitude": 0.4,
+    "wave": 0.7,
+    "whole": 0.2,
+    "speed": 0.9
+  },
+  "surface": {
+    "gloss": 0.15,
+    "roughness": 0.5,
+    "shine": 0.6
+  }
+}

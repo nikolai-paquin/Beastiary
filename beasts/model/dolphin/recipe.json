@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "id": "dolphin",
+  "name": "Dolphin",
+  "kind": "model",
+  "seed": 1,
+  "group": "Sea Mammals",
+  "size": {
+    "length": 2.4
+  },
+  "model": {
+    "axis": "z",
+    "pitch": 9
+  },
+  "rig": {
+    "joints": 14,
+    "head": 0.3,
+    "trail": 0.2
+  },
+  "motion": {
+    "plane": "up-down",
+    "amplitude": 0.55,
+    "wave": 0.7,
+    "whole": 0.25,
+    "flutter": 0,
+    "speed": 1.1
+  },
+  "surface": {
+    "roughness": 0.5,
+    "gloss": 0.15,
+    "finLight": 0.1,
+    "bump": 0.3,
+    "shine": 0.6
+  }
+}

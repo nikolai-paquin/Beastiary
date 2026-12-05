@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "musk-ox",
+  "name": "Musk Ox",
+  "kind": "model",
+  "seed": 1,
+  "group": "Animals",
+  "size": {
+    "length": 2.2
+  },
+  "model": {
+    "axis": "x",
+    "ground": true
+  },
+  "rig": {
+    "type": "four-legs"
+  },
+  "motion": {
+    "speed": 1,
+    "stride": 1
+  },
+  "surface": {
+    "fur": "animal/bear-fur",
+    "gloss": 0,
+    "roughness": 0.9,
+    "shine": 0.3,
+    "furLength": 0.6,
+    "furLay": 0.75,
+    "furBare": "#cdbf9f",
+    "furBareNear": 0.3
+  }
+}

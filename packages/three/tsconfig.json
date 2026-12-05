@@ -1,0 +1,10 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "paths": {
+      "@beastiary/core": ["../core/src/index.ts"],
+      "@natural-textures/core": ["../../../Web Texture Studio Texture.io/packages/core/src/index.ts"]
+    }
+  },
+  "include": ["src"]
+}

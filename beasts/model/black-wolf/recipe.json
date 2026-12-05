@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "id": "black-wolf",
+  "name": "Black Wolf",
+  "kind": "model",
+  "seed": 1,
+  "group": "Animals",
+  "size": {
+    "length": 1.6
+  },
+  "model": {
+    "axis": "x",
+    "ground": true
+  },
+  "rig": {
+    "type": "four-legs"
+  },
+  "motion": {
+    "speed": 1,
+    "stride": 1
+  },
+  "surface": {
+    "fur": "animal/wolf-fur",
+    "gloss": 0,
+    "roughness": 0.9,
+    "shine": 0.3
+  }
+}

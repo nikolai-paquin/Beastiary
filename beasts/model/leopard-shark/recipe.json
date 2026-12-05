@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "id": "leopard-shark",
+  "name": "Leopard Shark",
+  "kind": "model",
+  "seed": 1,
+  "group": "Sharks",
+  "size": {
+    "length": 1.5
+  },
+  "model": {
+    "flip": true
+  },
+  "motion": {
+    "amplitude": 0.6,
+    "wave": 1.0,
+    "whole": 0.4,
+    "speed": 1.0
+  },
+  "surface": {
+    "gloss": 0.15,
+    "roughness": 0.5,
+    "shine": 0.6
+  }
+}

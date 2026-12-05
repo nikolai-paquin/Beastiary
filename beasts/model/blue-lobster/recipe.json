@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "id": "blue-lobster",
+  "name": "Blue Lobster",
+  "kind": "model",
+  "seed": 1,
+  "group": "Crabs & Lobsters",
+  "size": {
+    "length": 0.5
+  },
+  "model": {
+    "axis": "z",
+    "pitch": 72,
+    "flip": true
+  },
+  "rig": {
+    "type": "limbs"
+  },
+  "motion": {
+    "stride": 0.6,
+    "speed": 1.2
+  },
+  "surface": {
+    "finLight": 0,
+    "gloss": 0.12,
+    "roughness": 0.55,
+    "shine": 0.6
+  }
+}

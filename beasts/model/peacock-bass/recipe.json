@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "peacock-bass",
+  "name": "Peacock Bass",
+  "kind": "model",
+  "seed": 1,
+  "group": "Fish",
+  "size": {
+    "length": 0.6
+  },
+  "surface": {
+    "gloss": 0.15,
+    "roughness": 0.5,
+    "shine": 0.6
+  }
+}

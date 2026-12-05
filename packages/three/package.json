@@ -1,0 +1,9 @@
+{
+  "name": "@beastiary/three",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Beastiary's three.js adapter for the WebGPU renderer: a recipe made into skinned meshes with Natural Textures surfaces.",
+  "license": "MIT",
+  "exports": { ".": "./src/index.ts" },
+  "peerDependencies": { "three": ">=0.187.0 <0.200.0" }
+}
