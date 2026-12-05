@@ -26,6 +26,13 @@ try {
   run('git', ['init', '-q', '-b', 'gh-pages'], work);
   run('git', ['add', '-A'], work);
   run('git', ['-c', `user.name=${read('git', ['config', 'user.name'])}`, '-c', `user.email=${read('git', ['config', 'user.email'])}`, 'commit', '-q', '-m', `Live demo, built from ${from}`], work);
-  run('git', ['push', '--force', remote, 'gh-pages'], work);
+  // (kept here as the local branch `gh-pages` too, so that it can be pushed from GitHub Desktop where the terminal has
+  // no sign-in for GitHub)
+  run('git', ['fetch', '-q', '--force', work, 'gh-pages:gh-pages']);
 } finally { rmSync(work, { recursive: true, force: true }); }
-console.log('Published. GitHub Pages takes a minute or two to show it.');
+try {
+  execFileSync('git', ['push', '--force', remote, 'gh-pages'], { cwd: ROOT, stdio: 'inherit', env: { ...process.env, GIT_TERMINAL_PROMPT: '0' } });
+  console.log('Published. GitHub Pages takes a minute or two to show it.');
+} catch {
+  console.log('\nThe demo is built and committed on the local branch `gh-pages`, but this terminal could not push it to GitHub.\nIn GitHub Desktop: switch to the branch gh-pages and press Publish branch (or Force push origin), then switch back to main.');
+}
