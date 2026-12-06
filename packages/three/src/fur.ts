@@ -15,7 +15,7 @@
 // The cost is the body drawn once for each shell, so the number of shells is the thing to turn down for the distance.
 import { InstancedBufferGeometry, SkinnedMesh, Vector3, Vector4, Color, type Material, type Skeleton, type Texture } from 'three';
 import { MeshStandardNodeMaterial, PhysicalLightingModel } from 'three/webgpu';
-import { attribute, diffuseColor, diffuseContribution, Discard, dot, float, instanceIndex, length, normalLocal, normalView, normalize, positionLocal, positionViewDirection, roughness, texture, transformNormalToView, uniform, uv, varying, vec2, vec3, vec4 } from 'three/tsl';
+import { attribute, diffuseColor, diffuseContribution, Discard, dot, float, instanceIndex, length, mix, normalLocal, normalView, normalize, positionLocal, positionViewDirection, roughness, smoothstep, texture, transformNormalToView, uniform, uv, varying, vec2, vec3, vec4 } from 'three/tsl';
 import { furShell, furStrand, furLight } from '@natural-textures/core/tsl/fur';
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -77,11 +77,18 @@ export const createFurCoat: FurMaker = (look, map, first, layers = 20) => {
     before.call(this, builder);
     // (between hairs, past a hair's tip, where no coat grows and on what is named bare, a shell shows nothing; the
     // body itself is drawn under them all)
-    const isBare: N = bareNear.greaterThan(0).and(length(paint.sub(bare)).lessThan(bareNear));
+    // (the bare colour is matched against the texture seen coarsely, so that the streaks and specks in a horn do not
+    // each count as coat)
+    const coarse: N = map ? (texture(map, uv()) as N).level(float(4)).rgb : paint;
+    // (and on the head, where the rig has the coat short, a colour need not be as near it: a horn is streaked with
+    // the coat's own browns, and each streak grew a tuft)
+    const isBare: N = bareNear.greaterThan(0).and(length(coarse.sub(bare)).lessThan(bareNear.mul((mix as N)(1.7, 1.0, (smoothstep as N)(0.3, 0.6, vAmount)))));
     // (the innermost shell is the dark skin at the hairs' roots: where there is no coat it must not be drawn either,
     // or the bare place would be dark)
     Discard(vAmount.lessThan(0.04).or(isBare).or(vH.greaterThan(0.0).and(margin.y.lessThanEqual(0.0).or(margin.x.lessThan(0.0)))));
-    diffuseColor.assign(vec4(hair.rgb.mul(hair.a), diffuseColor.a));
+    // (and a short coat is nearer the painted colour, so that it comes in out of the bare skin without an edge)
+    const full: N = (smoothstep as N)(0.04, 0.5, vAmount);
+    diffuseColor.assign(vec4((mix as N)(paint, hair.rgb.mul(hair.a), full), diffuseColor.a));
   };
   class FurLighting extends PhysicalLightingModel {
     direct({ lightDirection, lightColor, reflectedLight }: N) {

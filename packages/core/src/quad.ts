@@ -164,22 +164,73 @@ export function quadRig(P: Float32Array, I: Uint32Array | Uint16Array | number[]
     return { j: order.map((e) => e[1]), w: order.map((e) => e[0] / sum) };
   };
 
-  const fur = (i: number): number => {
-    const y = P[i * 3 + 1], t = along(i), front = P[i * 3 + 2] > fore.top[2] - fore.half && above(i) > -S * 0.16;
+  // Where the coat grows, and how long. First each point by where it is on the animal:
+  const low = Math.min(...legs.map((l) => l.footY)), knee = Math.max(...legs.map((l) => l.kneeY)), hd = joints[4].at;
+  const onHead = (i: number) => P[i * 3 + 2] > fore.top[2] - fore.half && above(i) > -S * 0.16;
+  const grows = (i: number): number => {
+    const y = P[i * 3 + 1], t = along(i), front = onHead(i);
     if (antler(i)) return 0;
-    // (and whatever stands far out from the head is antler or horn, not coat: ears are near it)
-    const hd = joints[4].at, out = Math.hypot(P[i * 3] - hd[0], P[i * 3 + 1] - hd[1], P[i * 3 + 2] - hd[2]);
+    // (and whatever stands far out from the head is antler or horn, not coat)
+    const out = Math.hypot(P[i * 3] - hd[0], P[i * 3 + 1] - hd[1], P[i * 3 + 2] - hd[2]);
     const over = front && t > NECK[1] && above(i) > 0;
     if (over && out > S * 0.19) return 0;
     // (and so is what rises well clear of the line of the neck, as antlers swept back over it do)
     const horn = (over ? 1 - smooth(S * 0.13, S * 0.19, out) : 1) * (front && t > 0.05 ? 1 - smooth(S * 0.1, S * 0.15, above(i)) : 1);
-    const low = Math.min(...legs.map((l) => l.footY)), knee = Math.max(...legs.map((l) => l.kneeY));
     // (hooves bare, the pasterns and cannons short-haired, the full coat from above the knee)
     const up = y < belly ? smooth(low * 0.55, low * 1.1, y) * (0.4 + 0.6 * smooth(knee * 0.8, belly, y)) : 1;
-    // (the face is short-haired and the end of the muzzle bare)
-    const face = front ? 1 - 0.6 * smooth(NECK[2] - 0.08, NECK[2] + 0.1, t) - 0.4 * smooth(0.9, 0.98, t) : 1;
+    // (the coat shortens little by little from the middle of the neck to the muzzle and ends at the tip of the nose,
+    // with no edge anywhere: a coat that stopped at a line behind the eyes showed that line, the owner's report of
+    // 2026-12-06)
+    const face = front ? (1 - 0.68 * smooth(NECK[1], NECK[2], t)) * (1 - 0.55 * smooth(NECK[2], 0.95, t)) * (1 - smooth(0.9, 1, t)) : 1;
     return clamp(up * face * horn);
   };
+  const coat = new Float32Array(welded).fill(1);
+  for (let i = 0; i < count; i++) coat[at0[i]] = Math.min(coat[at0[i]], grows(i));
+  // Then the thin things of the head: an antler, a horn's end, a tusk and the blade of an ear are a few centimetres
+  // through where the skull and the neck are many, and none of them wears the coat (an ear's own short hair is in the
+  // model's painting). How thick the animal is at a point is how far in, against the surface's normal, the far side
+  // lies (the shape diameter of Shapira, Shamir and Cohen-Or, "Consistent mesh partitioning and skeletonisation
+  // using the shape diameter function", The Visual Computer 2008, here from the mesh's own points and not from rays).
+  const nrm = new Float32Array(welded * 3), spot = new Float32Array(welded * 3);
+  for (let i = 0; i < count; i++) { spot[at0[i] * 3] = P[i * 3]; spot[at0[i] * 3 + 1] = P[i * 3 + 1]; spot[at0[i] * 3 + 2] = P[i * 3 + 2]; }
+  for (let f = 0; f + 2 < I.length; f += 3) {
+    const a = I[f] * 3, b = I[f + 1] * 3, c = I[f + 2] * 3, ux = P[b] - P[a], uy = P[b + 1] - P[a + 1], uz = P[b + 2] - P[a + 2], vx = P[c] - P[a], vy = P[c + 1] - P[a + 1], vz = P[c + 2] - P[a + 2];
+    const nx = uy * vz - uz * vy, ny = uz * vx - ux * vz, nz = ux * vy - uy * vx;
+    for (const k of [I[f], I[f + 1], I[f + 2]]) { nrm[at0[k] * 3] += nx; nrm[at0[k] * 3 + 1] += ny; nrm[at0[k] * 3 + 2] += nz; }
+  }
+  for (let v = 0; v < welded; v++) { const l = Math.hypot(nrm[v * 3], nrm[v * 3 + 1], nrm[v * 3 + 2]) || 1; nrm[v * 3] /= l; nrm[v * 3 + 1] /= l; nrm[v * 3 + 2] /= l; }
+  const head = new Uint8Array(welded);
+  for (let i = 0; i < count; i++) if (onHead(i) && along(i) > NECK[1] - 0.05) head[at0[i]] = 1;
+  const REACH = S * 0.05, cell = REACH / 2, cells = new Map<string, number[]>(), ck = (x: number, y: number, z: number) => `${x},${y},${z}`;
+  for (let v = 0; v < welded; v++) if (head[v]) { const k = ck(Math.floor(spot[v * 3] / cell), Math.floor(spot[v * 3 + 1] / cell), Math.floor(spot[v * 3 + 2] / cell)); const c = cells.get(k); if (c) c.push(v); else cells.set(k, [v]); }
+  for (let v = 0; v < welded; v++) {
+    if (!head[v] || coat[v] === 0) continue;
+    const px = spot[v * 3], py = spot[v * 3 + 1], pz = spot[v * 3 + 2], nx = nrm[v * 3], ny = nrm[v * 3 + 1], nz = nrm[v * 3 + 2];
+    // (only the cells that lie inward of the point need looking in)
+    let thick = REACH;
+    for (let step = 1; step <= 4; step++) {
+      const mx = px - nx * cell * (step - 0.5), my = py - ny * cell * (step - 0.5), mz = pz - nz * cell * (step - 0.5), cx = Math.floor(mx / cell), cy = Math.floor(my / cell), cz = Math.floor(mz / cell);
+      for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) for (let dz = -1; dz <= 1; dz++) {
+        const c = cells.get(ck(cx + dx, cy + dy, cz + dz));
+        if (!c) continue;
+        for (const q of c) {
+          if (nrm[q * 3] * nx + nrm[q * 3 + 1] * ny + nrm[q * 3 + 2] * nz > -0.3) continue;
+          const ex = spot[q * 3] - px, ey = spot[q * 3 + 1] - py, ez = spot[q * 3 + 2] - pz, d = Math.hypot(ex, ey, ez);
+          if (d < thick && -(ex * nx + ey * ny + ez * nz) > d * 0.8) thick = d;
+        }
+      }
+      if (thick < cell * step) break;
+    }
+    coat[v] *= smooth(S * 0.022, S * 0.04, thick);
+  }
+  // And last the edges are softened along the surface, toward the bare side only: the coat round a bare place is
+  // shorter, never a bare place furred.
+  let soft = new Float32Array(coat), softer = new Float32Array(welded);
+  for (let round = 0; round < 5; round++) {
+    for (let v = 0; v < welded; v++) { let sum = 0; for (const q of near[v]) sum += soft[q]; softer[v] = Math.min(soft[v], near[v].size ? 0.4 * soft[v] + (0.6 * sum) / near[v].size : soft[v]); }
+    [soft, softer] = [softer, soft];
+  }
+  const fur = (i: number): number => soft[at0[i]];
 
   // From a hold to every joint's turn. A hold is the body's place and pitch, the chest's pitch against it (the bend
   // of the back), the neck's and head's turns, and where each foot is against where it stands at rest.

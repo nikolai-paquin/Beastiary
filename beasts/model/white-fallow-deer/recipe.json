@@ -23,6 +23,7 @@
     "fur": "animal/deer-hide",
     "gloss": 0,
     "roughness": 0.9,
-    "shine": 0.3
+    "shine": 0.3,
+    "furContrast": 0.3
   }
 }
